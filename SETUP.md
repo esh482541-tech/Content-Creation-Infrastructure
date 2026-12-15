@@ -33,6 +33,9 @@ pip install pillow faster-whisper rembg diffusers transformers torch
 
 > تنزيل الموديلات بياخد وقت ومساحة أول مرة بس. بعد كده بيشتغل من غير إنترنت.
 
+> لو الصور المبدئية طلعت مربعات فاضية مكان العربي، ثبّت المكتبتين دول مرة واحدة:
+> `pip install arabic-reshaper python-bidi`
+
 ---
 
 ## Piper (تحويل النص لصوت عربي)

@@ -61,20 +61,30 @@ def main() -> None:
     w, h = (int(x) for x in str(data.get("size", "1080x1920")).lower().split("x"))
     top, bottom = PALETTES.get(data.get("channel", "default"), PALETTES["default"])
 
-    def shape_ar(text: str):
-        """Pillow مش بيوصل الحروف العربية لوحده. لو المكتبات موجودة بنستخدمها،
-        ولو مش موجودة منكتبش عربي مكسّر (بنكتب رقم المشهد بس)."""
+    def draw_ar(draw, xy, text, font):
+        """العربي محتاج تشكيل حروف واتجاه من اليمين. Pillow بيعملها لو raqm متاح،
+        وإلا بنستخدم arabic_reshaper، وإلا منكتبش عربي مكسّر."""
+        try:
+            draw.text(xy, text, font=font, fill=(255, 255, 255), direction="rtl", language="ar")
+            return True
+        except Exception:
+            pass
         try:
             import arabic_reshaper
             from bidi.algorithm import get_display
 
-            return get_display(arabic_reshaper.reshape(text))
+            draw.text(xy, get_display(arabic_reshaper.reshape(text)), font=font, fill=(255, 255, 255))
+            return True
         except Exception:
-            return None
+            return False
 
-    font_path = find_font()
-    font_big = ImageFont.truetype(font_path, 90) if font_path else ImageFont.load_default()
-    font_small = ImageFont.truetype(font_path, 48) if font_path else ImageFont.load_default()
+    # خطين: واحد للعربي وواحد للاتيني. خط العربي مش دايمًا فيه حروف لاتينية،
+    # فلو استخدمنا واحد بس بتطلع مربعات فاضية.
+    ar_path = find_font()
+    latin_path = next((p for p in FONT_CANDIDATES if os.path.exists(p)), ar_path)
+    font_big = ImageFont.truetype(latin_path, 90) if latin_path else ImageFont.load_default()
+    font_small = ImageFont.truetype(latin_path, 48) if latin_path else ImageFont.load_default()
+    font_ar = ImageFont.truetype(ar_path, 48) if ar_path else font_small
 
     for i, scene in enumerate(data["scenes"], 1):
         out = os.path.join(pdir, scene["image"])
@@ -92,13 +102,16 @@ def main() -> None:
 
         draw.text((60, 90), f"SCENE {i}", font=font_big, fill=(255, 255, 255))
         text = scene.get("on_screen") or scene.get("narration", "")
-        shaped = shape_ar(text)
-        if shaped:
+        ok = False
+        if text:
+            # بنقسّم النص لأسطر قصيرة عشان يبان على الموبايل
+            lines = [text[j : j + 24] for j in range(0, len(text), 24)][:6]
             y = 240
-            for line in [shaped[j : j + 26] for j in range(0, len(shaped), 26)][:6]:
-                draw.text((60, y), line, font=font_small, fill=(255, 255, 255))
+            for line in lines:
+                if draw_ar(draw, (60, y), line, font_ar):
+                    ok = True
                 y += 64
-        else:
+        if not ok:
             draw.text((60, 240), "placeholder image", font=font_small, fill=(255, 255, 255))
 
         img.save(out)

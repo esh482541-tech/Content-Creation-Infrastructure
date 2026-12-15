@@ -1,0 +1,47 @@
+{
+  "title": "اللي جوه الحيطة",
+  "channel": "horror",
+  "size": "1080x1920",
+  "fps": 30,
+  "voice": "voice/voice.wav",
+  "music": "",
+  "music_volume": 0.12,
+  "font": "Cairo",
+  "scenes": [
+    {
+      "image": "images/scene_01.png",
+      "narration": "البيت كان هادي، إلا صوت خفيف جوه الحيطة.",
+      "on_screen": "صوت جوه الحيطة",
+      "image_prompt": "old egyptian apartment room at night, single dim lamp, cracked wall, cinematic, vertical 9:16, no text",
+      "duration": 6.0
+    },
+    {
+      "image": "images/scene_02.png",
+      "narration": "كل ليلة بيزيد شوية. وكل ليلة بيقرّب.",
+      "on_screen": "بيقرّب كل ليلة",
+      "image_prompt": "close up of cracked plaster wall with a dark thin opening, warm lamp light, eerie, vertical 9:16, no text",
+      "duration": 6.0
+    },
+    {
+      "image": "images/scene_03.png",
+      "narration": "حطّ ودنُه على الحيطة، سمع نفسه بيقول اسمه.",
+      "on_screen": "سمع اسمه",
+      "image_prompt": "man pressing ear against a wall in a dark hallway, dramatic shadows, cinematic, vertical 9:16, no text",
+      "duration": 6.0
+    },
+    {
+      "image": "images/scene_04.png",
+      "narration": "قام بسرعة، بص في المراية، ولقى الحيطة وراه.",
+      "on_screen": "الحيطة وراه",
+      "image_prompt": "dark bathroom mirror reflection showing a wall behind the person, unsettling, cinematic, vertical 9:16, no text",
+      "duration": 6.0
+    },
+    {
+      "image": "images/scene_05.png",
+      "narration": "وانت ساكن في بيتك… متأكد إن الحيطة مكانها؟",
+      "on_screen": "متأكد؟",
+      "image_prompt": "empty dark room with one wall slightly out of place, faint light, cinematic horror, vertical 9:16, no text",
+      "duration": 6.0
+    }
+  ]
+}

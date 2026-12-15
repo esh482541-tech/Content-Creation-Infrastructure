@@ -1,0 +1,15 @@
+# ملفات مؤقتة ومخرجات كبيرة - مش بنرفعها على GitHub
+build/
+out/
+*.mp4
+*.wav
+*.mp3
+*.onnx
+*.safetensors
+*.ckpt
+__pycache__/
+*.pyc
+.venv/
+venv/
+models/
+.DS_Store

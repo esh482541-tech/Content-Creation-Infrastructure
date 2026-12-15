@@ -1,0 +1,47 @@
+{
+  "title": "اغسل إيدك يا بطل",
+  "channel": "kids",
+  "size": "1080x1920",
+  "fps": 30,
+  "voice": "voice/voice.wav",
+  "music": "",
+  "music_volume": 0.12,
+  "font": "Cairo",
+  "scenes": [
+    {
+      "image": "images/scene_01.png",
+      "narration": "نونو رجع من اللعب وإيديه مليانة تراب.",
+      "on_screen": "إيدين مليانة تراب",
+      "image_prompt": "cute cartoon bear cub with muddy paws, bright colors, kids cartoon style, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_02.png",
+      "narration": "ماما قالت له: الميكروب بيختبي في إيدك!",
+      "on_screen": "فين الميكروب؟",
+      "image_prompt": "cartoon mother bear pointing at tiny germ characters on cub paws, friendly not scary, kids cartoon, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_03.png",
+      "narration": "نونو فتح الحنفية وحط صابون.",
+      "on_screen": "صابون وميّة",
+      "image_prompt": "cartoon bear cub washing paws with soap bubbles at a sink, cheerful, kids cartoon, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_04.png",
+      "narration": "وعدّ للعشرين وهو بيغسل بين صوابعه.",
+      "on_screen": "١ … ٢٠",
+      "image_prompt": "cartoon bear cub counting on paws with bubbles, happy expression, kids cartoon, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_05.png",
+      "narration": "إيدك نضيفة يعني صحتك قوية. برافو يا بطل!",
+      "on_screen": "برافو يا بطل",
+      "image_prompt": "cartoon bear cub showing clean shiny paws with sparkles, celebration, kids cartoon, vertical 9:16, no text",
+      "duration": 5.0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "إعلان محل",
+  "channel": "promo",
+  "size": "1080x1920",
+  "fps": 30,
+  "voice": "voice/voice.wav",
+  "music": "",
+  "music_volume": 0.12,
+  "font": "Cairo",
+  "scenes": [
+    {
+      "image": "images/scene_01.png",
+      "narration": "زهقت من الأكل اللي طعمه زي بعضه؟",
+      "on_screen": "زهقت؟",
+      "image_prompt": "bored person looking at a plain boring meal, warm restaurant lighting, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_02.png",
+      "narration": "عندنا كل حاجة طازة، بتتعمل قدامك.",
+      "on_screen": "طازة قدامك",
+      "image_prompt": "fresh food being prepared on a grill, steam, vibrant colors, appetizing, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_03.png",
+      "narration": "والطعم اللي هتحكي عنه لأصحابك.",
+      "on_screen": "طعم يتحكي",
+      "image_prompt": "happy friends eating together at a small restaurant, warm light, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_04.png",
+      "narration": "تعالى النهاردة، وقولنا جربت منين.",
+      "on_screen": "تعالى النهاردة",
+      "image_prompt": "restaurant storefront at night with warm inviting lights, vertical 9:16, no text",
+      "duration": 5.0
+    }
+  ]
+}

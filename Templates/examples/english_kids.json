@@ -1,0 +1,47 @@
+{
+  "title": "Wash Your Hands",
+  "channel": "english",
+  "size": "1080x1920",
+  "fps": 30,
+  "voice": "voice/voice.wav",
+  "music": "",
+  "music_volume": 0.12,
+  "font": "Cairo",
+  "scenes": [
+    {
+      "image": "images/scene_01.png",
+      "narration": "Cubby came back from playing outside.",
+      "on_screen": "Dirty paws!",
+      "image_prompt": "cute cartoon bear cub with muddy paws, bright colors, kids cartoon style, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_02.png",
+      "narration": "His paws were very, very dirty.",
+      "on_screen": "Very dirty",
+      "image_prompt": "close up of cartoon bear cub muddy paws with tiny germs, friendly, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_03.png",
+      "narration": "So he used soap and water.",
+      "on_screen": "Soap and water",
+      "image_prompt": "cartoon bear cub washing paws with soap bubbles at a sink, cheerful, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_04.png",
+      "narration": "He counted to twenty, then rinsed.",
+      "on_screen": "One to twenty",
+      "image_prompt": "cartoon bear cub counting with bubbles, happy, vertical 9:16, no text",
+      "duration": 5.0
+    },
+    {
+      "image": "images/scene_05.png",
+      "narration": "Clean paws, happy Cubby. Well done!",
+      "on_screen": "Well done!",
+      "image_prompt": "cartoon bear cub showing shiny clean paws with sparkles, celebration, vertical 9:16, no text",
+      "duration": 5.0
+    }
+  ]
+}
